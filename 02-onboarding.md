@@ -6,8 +6,8 @@ Onboarding resources:
 
 | Doc | Overview |
 |--|--|
-| [Engineering Team Introduction](./02-01-engineering-team-intro.md) | A brief introduction |
-| [Tools](./02-02-tools.md) | Tools you will need to install on your machine |
-| [Development Machine Setup](./02-03-development-machine-setup.md) | Development machine setup for this project |
+| [Engineering Team Introduction](02-01-engineering-team-intro) | A brief introduction |
+| [Tools](02-02-tools) | Tools you will need to install on your machine |
+| [Development Machine Setup](02-03-development-machine-setup) | Development machine setup for this project |
 
 
