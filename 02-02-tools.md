@@ -1,8 +1,12 @@
-# [Project] Tools
+# [Project] 도구
 
-Please install following tools
+다음 도구들을 설치해주세요:
 
-| Tool               | Version   | Required       |
-| ------------------ | --------- | -------------- |
-| [Name of the tool] | [Version] | [Yes/Optional] |
-
+| Tool               | Version        | Required       |
+| ------------------ | -------------- | -------------- |
+| Unity              | 2021.3.42f1    | Yes            |
+| Blender            | 4.2.1 LTS      | Yes            |
+| Visual Studio Code | 최신 버전        | Yes            |
+| Git                | 최신 버전        | Yes            |
+| Slack              | 최신 버전        | Optional       |
+| Zoom               | 최신 버전        | Optional       |

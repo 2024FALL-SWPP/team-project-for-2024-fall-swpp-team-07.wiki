@@ -1,44 +1,50 @@
-# Team 07 Structure
+# 팀 07 구조
 
-Please specify following team details:
+다음 팀 세부사항을 명시해주세요:
 
-**Total Team Size**: [4]
+**총 팀 인원**: [5명]
 
-| Role               | Name   | Email   |
-| ------------------ | ------ | ------- |
-| Project Manager    | [Name] | [Email] |
-| Scrum Master       | [Name] | [Email] |
-| 서기 (회의록 작성)     | [Name] | [Email] |
-| Assets Designer    | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Tester             | [Name] | [Email] |
+| 역할               | 이름    | 이메일      |
+| ------------------ | ------- | ----------- |
+| 프로젝트 매니저     | [이름]  | [이메일]    |
+| 스크럼 마스터      | [이름]  | [이메일]    |
+| 서기 (회의록 작성)  | [이름]  | [이메일]    |
+| 자산 디자이너       | [이름]  | [이메일]    |
+| 개발자             | [이름]  | [이메일]    |
+| 개발자             | [이름]  | [이메일]    |
+| 테스터             | [이름]  | [이메일]    |
 
-## Responsibilities
+## 역할 및 책임
 
-### Project Manager
+### 프로젝트 매니저
 
-- [ ] Owns end-to-end delivery of the project
-- [ ] Owns project delivery plan
-- [ ] Facilitate scrum meetings
+- [ ] 프로젝트의 전반적인 인도 책임을 가짐
+- [ ] 프로젝트 인도 계획을 수립 및 관리
+- [ ] 스크럼 회의를 주관
 
-### Software Architect
+### 소프트웨어 아키텍트
 
-- [ ] Owns technical quality of the delivery
-- [ ] Maintains software architecture
-- [ ] New developer onboarding
-- [ ] Sets code review process
+- [ ] 기술적인 품질 관리를 책임
+- [ ] 소프트웨어 아키텍처를 유지 관리
+- [ ] 새로운 개발자 온보딩 담당
+- [ ] 코드 리뷰 프로세스 설정
 
-### Product Owner
+### 제품 관리자
 
-- [ ] Works with customer to define product backlog in JIRA or related
-- [ ] Acts as a point of contact for the team for any business requirement clarifications
+- [ ] 고객과 협력하여 JIRA 또는 관련 도구에서 제품 백로그 정의
+- [ ] 팀의 비즈니스 요구사항에 대한 명확한 소통 창구 역할
 
-### Scrum Master
+### 스크럼 마스터
 
+- [ ] 스크럼 프로세스를 관리하고 팀이 스크럼 규칙을 준수하도록 돕습니다
+- [ ] 장애물 제거 및 문제 해결을 지원
 
-## Rules
+## 규칙
 
+- [ ] 모든 팀원은 주어진 역할과 책임을 준수해야 합니다
+- [ ] 정기 회의에 반드시 참석해야 하며, 필요한 경우 사전에 알림을 제공해야 합니다
 
+## 회의 시간
 
-## Meeting Hours
+- 코어 회의 시간: 매주 수요일 실습 종료 후 1~2시간
+- 예비 회의 시간: 월요일, 금요일 오후 6시 ~ 10시 중 2시간

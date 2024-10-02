@@ -1,18 +1,11 @@
-# Engineering Team Introduction
+# 엔지니어링 팀 소개
 
-## Work Hours
+## 근무 시간
 
-Team work from [X] to [Y] in [Timezone].
+팀의 코어 타임은 매주 수요일 실습 시간 종료 후 1~2시간입니다. 
+예비 회의 시간은 월요일과 금요일 오후 6시부터 10시 사이에 2시간 동안 진행됩니다. 
+각자는 그 외 시간에 개별적으로 개발을 진행합니다.
 
-## Communication
+## 커뮤니케이션
 
-Team using [Tool] for communication. We are available on [Channel].
-
-## Important Meetings
-
-Below is the table of important events with their timing.
-
-| Meeting       | Time                     | Required       |
-| ------------- | ------------------------ | -------------- |
-| [Daily Scrum] | [10:00am to 10:30am IST] | [Yes/Optional] |
-
+팀은 슬랙, 줌, 그리고 대면 회의를 통해 소통합니다. 주요 소통 채널은 슬랙 [Channel]입니다.

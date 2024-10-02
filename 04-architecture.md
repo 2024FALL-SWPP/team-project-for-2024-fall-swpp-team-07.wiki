@@ -1,38 +1,37 @@
-# [Project] Software Architecture
+# [Project] 소프트웨어 아키텍처
 
-We plan to build the application using [Architecture] style. 
+우리는 이 애플리케이션을 [Architecture] 스타일을 사용하여 개발할 계획입니다.
 
-## Architecture Diagram
+## 아키텍처 다이어그램
 
 ![](architecture.png)
 
-> We recommend building architecture using [Draw.io](https://app.diagrams.net/). Draw.io also has a desktop application.
+> 아키텍처 설계에는 [Draw.io](https://app.diagrams.net/)를 사용할 것을 권장합니다. Draw.io는 데스크톱 애플리케이션도 제공합니다.
 
-You can also document your architecture using [C4Model](https://c4model.com/).  We recommend C1(System Context) and C2(Container) diagrams.
+또한 [C4Model](https://c4model.com/)을 사용하여 아키텍처를 문서화할 수 있습니다. 우리는 C1(시스템 컨텍스트)와 C2(컨테이너) 다이어그램을 권장합니다.
 
-> C4 model is a lean graphical notation technique for modelling the architecture of software systems. It is based on a structural decomposition of a system into containers and components and relies on existing modelling techniques such as the Unified Modelling Language (UML) or Entity Relation Diagrams (ERD) for the more detailed decomposition of the architectural building blocks.
+> C4 모델은 소프트웨어 시스템의 아키텍처를 모델링하기 위한 간결한 그래픽 표기법입니다. 시스템을 컨테이너 및 컴포넌트로 구조적으로 분해하고, UML 또는 ERD와 같은 기존 모델링 기법에 의존하여 더 세부적으로 구성 요소를 표현합니다.
 
-## Technologies
+## 기술 스택
 
-The list of technologies we will use to build the application are as follows:
+우리가 애플리케이션을 개발하기 위해 사용할 기술 목록은 다음과 같습니다:
 
-| Technology          | Purpose                | Version  |
-| ------------------- | ---------------------- | -------- |
-| [Java]              | [Programming Language] | [11.0.9] |
-| [Postgres]          | [Database]             | [13.1]   |
-| [Backend Framework] | [Spring Boot]          | [2.4.1]  |
-| [Frontend]          | [React]                | [17.0.1] |
+| Technology          | Purpose                    | Version  |
+| ------------------- | -------------------------- | -------- |
+| [C#]                | [Programming Language]      | [9.0]    |
+| [Unity]             | [Game Engine]               | [2024.x] |
+| [Blender]           | [3D Asset Creation]         | [3.6]    |
+| [Backend API]       | [Custom Backend (if needed)]| [N/A]    |
 
-## Non-functional Requirements
+## 비기능적 요구 사항
 
-Non-functional requirement for the project are:
+이 프로젝트의 비기능적 요구 사항은 다음과 같습니다:
 
-| Quality Attribute | Description                                                  | Target                                                       |
-| ----------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [Performance]     | [Transaction Response Time]                                  | [2 seconds]                                                  |
-| [Availability]    | [System Uptime]                                              | [99.9]                                                       |
-| [Throughput]      | [Number of requests/transactions per second at peak time]    | [1000 RPS]                                                   |
-| [Auditability]    | [Ability of the application to show what has happened to it, who did it and when] | [A log file that captures the event with the timestamp]      |
-| [Reliability]     | [Mean time to recovery]                                      | [System should be able to recover from failure under 5 mins] |
-| [Usability]       | [Usability can be described as the capacity of a system to provide a condition for its users to perform the tasks safely, effectively, and efficiently while enjoying the experience] | [Browsers: Chrome, IE, Firefox] <br />[Screen Size]          |
-
+| Quality Attribute   | Description                                                  | Target                                                       |
+| ------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [Performance]       | [게임 프레임 속도 및 반응성]                                 | [60 FPS 이상]                                                |
+| [Availability]      | [서버나 온라인 기능의 가용성 (해당 시)]                       | [99.9%]                                                      |
+| [Throughput]        | [최대 트래픽에서 처리 가능한 동시 사용자 수]                  | [1000명 동시 접속 가능]                                       |
+| [Auditability]      | [로그를 통해 게임에서 발생한 주요 이벤트 기록]                 | [로그 파일에 타임스탬프와 함께 이벤트 기록]                    |
+| [Reliability]       | [오류 발생 시 복구까지의 평균 시간]                            | [오류 발생 후 5분 이내에 시스템 복구 가능]                    |
+| [Usability]         | [사용자가 게임을 쉽게 즐길 수 있는 인터페이스 및 경험]         | [플랫폼: Windows, Mac] <br />[스크린 해상도: 최소 1920x1080]  |
