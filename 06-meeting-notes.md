@@ -10,6 +10,6 @@
 | Document                                | Date (Duration)           | Participants           |
 | --------------------------------------- | ------------------------- | ---------------------- |
 | [10월 1주차 정기회의](https://irradiated-mail-960.notion.site/24-10-02-1138702bbb2380e6a24ad8914343a917) | 2024-10-02 (1h 30m)       | All  |
-| [10월 1주차 정기회의]() | 2024-10-07 (30m)       | All  |
+| [10월 1주차 정기회의](https://irradiated-mail-960.notion.site/1138702bbb2380c5aa05d27ce6467e99?v=1138702bbb2381d1a6bf000c74e20daa&p=d361d97a62d045ee94f25edb84a1c334&pm=s) | 2024-10-07 (30m)       | All  |
 
 > 각 회의록은 해당 링크를 통해 Notion 페이지에서 열람 가능합니다.
