@@ -12,6 +12,7 @@
 <br/>
 <br/>
 
+<div align="center">
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
@@ -23,3 +24,4 @@
 | [Meeting notes](./06-meeting-notes)                   | 회의 기록과 관련된 문서                                            |
 | [Release and Deployment](./07-release-and-deployment) | 릴리즈 및 배포와 관련된 문서                                        |
 
+</div>
