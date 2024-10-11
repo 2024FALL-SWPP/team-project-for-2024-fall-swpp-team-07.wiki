@@ -6,5 +6,5 @@
 
 | Document                                  | Details                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [template (ex. 에섯 생성 일지)](05-skill-doc-1) | A template for documenting design for a technical problem | <WIP/Implemented/Archived> |
+| [[Unity] Unity에서의 멀티플레이](05-skill-doc-1) | 멀티플레이 구현에 대한 사전조사 내용 기록 | <WIP/Implemented/Archived> |
 
