@@ -7,4 +7,5 @@
 | Document                                  | Details                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [[Unity] Unity에서의 멀티플레이](05-skill-doc-1) | 멀티플레이 구현에 대한 사전조사 내용 기록 | <WIP/Implemented/Archived> |
+| [[Github] 협업에서 필수인 pre-commit(05-skill-doc-2) | 효율적인 협업을 위한 pre-commit hook 구현 | <WIP/Implemented/Archived> |
 
