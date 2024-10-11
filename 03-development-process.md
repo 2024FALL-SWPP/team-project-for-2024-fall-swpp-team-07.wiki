@@ -46,10 +46,11 @@ Pull Request를 생성할 때는 다음 사항들을 반드시 확인해야 합�
 - (**) pre-commit을 돌렸는가?
 
 PR 형식:
-```markdown
-# PR 제목
-[feature/engine-issue-15469] 엔진 기능 추가
 
+제목은 `[feature/engine-issue-15469] 엔진 기능 추가` 형식으로 작성.
+
+내용은 아래와 같이 작성 (default template 적용 완료)
+```markdown
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] Feat : 새로운 기능 추가
 -[] Bug : 버그 발견
@@ -77,7 +78,8 @@ PR 형식:
 - [ ] 성능 최적화 가능성 평가
 ```
 
-PR은 지정된 pair와 리뷰 후 Slack 채널에 알림을 전송하고, PR 검토 후 merge 방식으로 병합합니다. 
+PR은 지정된 pair 리뷰어 지정, 리뷰어는 슬랙 알림을 받고 PR 검토 후 merge 방식으로 병합합니다. 
 
 ## Slack 알림 예시
-- "[PR] feature/engine-issue-15469 기능 개발 완료 - 리뷰 요청합니다."
+
+- 자동화 완료
