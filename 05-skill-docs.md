@@ -6,8 +6,8 @@
 
 | Document                                  | Details                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[Unity] Unity에서의 멀티플레이.pdf](https://github.com/user-attachments/files/17355387/Unity.Unity.pdf) | 멀티플레이 구현에 대한 사전조사 내용 기록 | <WIP/Implemented/Archived> |
-| [[Github] 협업에서 필수인 pre-commit.pdf](https://github.com/user-attachments/files/17355388/Github.pre-commit.pdf) | 효율적인 협업을 위한 pre-commit hook 구현 | <WIP/Implemented/Archived> |
+| [[Unity] Unity에서의 멀티플레이.pdf](https://github.com/user-attachments/files/17355387/Unity.Unity.pdf) | 멀티플레이 구현에 대한 사전조사 내용 기록 | 24.10.11 작성 완료 |
+| [[Github] 협업에서 필수인 pre-commit.pdf](https://github.com/user-attachments/files/17355388/Github.pre-commit.pdf) | 효율적인 협업을 위한 pre-commit hook 구현 | 24.10.12 작성 완료 |
 
 
 
