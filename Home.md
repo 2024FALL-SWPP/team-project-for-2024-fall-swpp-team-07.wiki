@@ -19,9 +19,9 @@
 | [Team](./01-team)                                     | 팀 구조와 관련된 문서                                             |
 | [Onboarding](./02-onboarding)                         | 온보딩 관련                                                     |
 | [Development Process](./03-development-process)       | 소프트웨어 개발 프로세스와 관련된 문서                                 |
-| [Architecture](./04-architecture)                     | 소프트웨어 아키텍처와 관련된 문서                                     |
-| [Skill Docs](./05-skill-docs)                         | 엔지니어링 기술 문서와 관련된 문서                                    |
-| [Meeting notes](./06-meeting-notes)                   | 회의 기록과 관련된 문서                                            |
+| [Submissions](./04-submissions)                       | 제안서, 발표자료, 보고서 등 제출 문서                                 |
+| [Skill Docs](./05-skill-docs)                         | 기술 관련 로그                                                   |
+| [Meeting notes](./06-meeting-notes)                   | 정기 / 비정기 회의 기록                                           |
 | [Release and Deployment](./07-release-and-deployment) | 릴리즈 및 배포와 관련된 문서                                        |
 
 </div>
