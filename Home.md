@@ -16,9 +16,9 @@
 
 | Topic                                                 | Description                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Team](./01-team)                                     | 팀 구조와 관련된 문서                                             |
+| [Team](./01-team)                                     | 팀 소개                                                        |
 | [Onboarding](./02-onboarding)                         | 온보딩 관련                                                     |
-| [Development Process](./03-development-process)       | 소프트웨어 개발 프로세스와 관련된 문서                                 |
+| [Development Process](./03-development-process)       | 소프트웨어 개발 프로세스                                           |
 | [Submissions](./04-submissions)                       | 제안서, 발표자료, 보고서 등 제출 문서                                 |
 | [Skill Docs](./05-skill-docs)                         | 기술 관련 로그                                                   |
 | [Meeting notes](./06-meeting-notes)                   | 정기 / 비정기 회의 기록                                           |
