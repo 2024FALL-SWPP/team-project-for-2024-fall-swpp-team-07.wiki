@@ -4,4 +4,4 @@ Author: [김민서]
 
 작성일: 2024.10.11
 
-[노션 외부링크](https://irradiated-mail-960.notion.site/Github-pre-commit-11c8702bbb23803c8c0befbbe699b728)
+[협업에 필수인 pre-commit.pdf](https://github.com/user-attachments/files/17355342/pre-commit.pdf)
