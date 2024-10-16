@@ -21,7 +21,8 @@
 | [Development Process](./03-development-process)       | 소프트웨어 개발 프로세스                                           |
 | [Submissions](./04-submissions)                       | 제안서, 발표자료, 보고서 등 제출 문서                                 |
 | [Skill Docs](./05-skill-docs)                         | 기술 관련 로그                                                   |
-| [Meeting notes](./06-meeting-notes)                   | 정기 / 비정기 회의 기록                                           |
-| [Release and Deployment](./07-release-and-deployment) | 릴리즈 및 배포와 관련된 문서                                        |
+| [Asset Docs](./06-asset-docs)                         | 에셋 조사, 제작 관련 로그 (스크린샷)                                 |
+| [Meeting notes](./07-meeting-notes)                   | 정기 / 비정기 회의 기록                                           |
+| [Release and Deployment](./08-release-and-deployment) | 릴리즈 및 배포와 관련된 문서                                        |
 
 </div>
