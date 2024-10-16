@@ -18,6 +18,7 @@
 | [10월 2주차 비정기회의.pdf](https://github.com/user-attachments/files/17355378/1007.pdf) | 2024-10-07 (1h)          | All  |
 | [10월 2주차 정기회의.pdf](https://github.com/user-attachments/files/17355380/1009.pdf) | 2024-10-09 (2h)           | All  |
 | [10월 2주차 비정기회의.pdf](https://github.com/user-attachments/files/17355381/1012.pdf) | 2024-10-12 (1h 20m)      | All |
+| [10월 3주차 정기회의.pdf](https://github.com/user-attachments/files/17399849/241016_.pdf) | 2024-10-16 (1h 10m)      | All |
 
 
 > 각 회의록은 Notion을 통해 작성 후 pdf로 업로드 중입니다.
