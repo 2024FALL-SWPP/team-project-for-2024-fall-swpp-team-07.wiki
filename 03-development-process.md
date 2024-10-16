@@ -8,21 +8,23 @@
 
 모든 브랜치는 다음과 같은 규칙에 따라 이름을 지정해야 합니다:
 
-- `feature/{issue type}-issue-{number}`: 새로운 기능 추가 시 사용
-- `bugfix/{issue type}-issue-{number}`: 버그 수정 시 사용
+- `feature/issue-{number}`: 새로운 기능 추가 시 사용
+- `bugfix/issue-{number}`: 버그 수정 시 사용
 
 예시:
-- `feature/engine-issue-15469`
-- `bugfix/ui-issue-15469`
+- `feature/issue-123`
+- `bugfix/issue-222`
 
-> `{issue type}`은 개발 중인 기능이나 버그의 주요 영역 (예: `engine`, `ui`, `network`)을 의미합니다.
+> 작업 유형에 따라 `feature`, `bugfix`, `refactor`, `test`, `docs`, `hotfix` 등을 지정합니다.
+
+> issue number에는 백로그 및 timeline에 기록되어 있는 `task id`를 적습니다.
 
 ## 커밋 규칙
 
 커밋 전에는 **pre-commit** 훅을 적용하여 코딩 스타일을 통일한 후에만 커밋할 수 있도록 설정됩니다. 개발자들은 아래 순서를 따릅니다:
 
 1. `main` 브랜치 최신화: `git pull origin main`
-2. Feature 브랜치 생성: `git checkout -b feature/engine-issue-15469`
+2. Feature 브랜치 생성: `git checkout -b feature/issue-221`
 3. 요구 사항에 맞춰 개발 수행
 4. 커밋 전 `pre-commit` 훅을 통해 코드 스타일 통일
 5. 코드 커밋 및 원격 저장소로 푸시
@@ -31,9 +33,22 @@
 8. 리뷰어가 제공한 리뷰 내용 반영
 9. 리뷰 완료 후 PR merge
 
+## 커밋 메시지 컨벤션
+
+개인 개발환경에서 작업 중에, 혹은 github wiki docs 작성 시에 지켜야 합니다.
+
+예시:
+
+```
+git commit -m "add: user login function, db connection"
+```
+
+> `add:`, `fix:`, `refactor:`, `test:`, `style:` 등의 prefix와 함께 핵심 변경내용을 한두줄로 간결하게 요약하여 작성합니다. 
+ 
+
 ## 개발 시 주의할 점
 
-- feature 브랜치에 개발을 할 때에는 꼭 브랜치 전략에 따라 작업하기
+- 꼭 브랜치 전략에 따라 작업하기
 - 개발할 때는 git commit을 자주 남기기 (큰 기능 하나에 대해 세부 체크포인트마다 커밋)
 - 코드 리뷰가 편하게 주석을 자주 달자 (함수별, 함수 내 핵심 로직별)
 
@@ -47,7 +62,7 @@ Pull Request를 생성할 때는 다음 사항들을 반드시 확인해야 합�
 
 PR 형식:
 
-제목은 `[feature/engine-issue-15469] 엔진 기능 추가` 형식으로 작성.
+제목은 `[feature/issue-221] 엔진 기능 추가` 형식으로 작성.
 
 내용은 아래와 같이 작성 (default template 적용 완료)
 ```markdown
