@@ -12,17 +12,40 @@
 <br/>
 <br/>
 
-<div align="center">
-
-| Topic                                                 | Description                                                  |
-| ----------------------------------------------------- | ------------------------------------------------------------ |
-| [Team](./01-team)                                     | 팀 소개                                                        |
-| [Onboarding](./02-onboarding)                         | 온보딩 관련                                                     |
-| [Development Process](./03-development-process)       | 소프트웨어 개발 프로세스                                           |
-| [Submissions](./04-submissions)                       | 제안서, 발표자료, 보고서 등 제출 문서                                 |
-| [Skill Docs](./05-skill-docs)                         | 기술 관련 로그                                                   |
-| [Asset Docs](./06-asset-docs)                         | 에셋 조사, 제작 관련 로그 (스크린샷)                                 |
-| [Meeting notes](./07-meeting-notes)                   | 정기 / 비정기 회의 기록                                           |
-| [Release and Deployment](./08-release-and-deployment) | 릴리즈 및 배포와 관련된 문서                                        |
-
+<div>
+  <h2>📑 Welcome to the Project Wiki 📑</h2>
+  <ul style="list-style-type:none;">
+    <li style="padding: 10px;">
+      <h3>📂 <a href="./01-team">Team</a></h3>
+      프로젝트를 이끄는 팀에 대한 소개와 팀 구성원에 대한 정보를 제공합니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>📋 <a href="./02-onboarding">Onboarding</a></h3>
+      엔지니어링 팀에 대한 소개와 온보딩에 관련된 문서입니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>🔧 <a href="./03-development-process">Development Process</a></h3>
+      소프트웨어 개발 절차 및 컨벤션을 설명합니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>📄 <a href="./04-submissions">Submissions</a></h3>
+      제안서, 발표자료, 보고서 등 제출된 모든 문서를 확인할 수 있습니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>📚 <a href="./05-skill-docs">Skill Docs</a></h3>
+      프로젝트에서 활용된 기술과 관련된 로그 및 개발 노하우가 담겨 있습니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>🛠 <a href="./06-asset-docs">Asset Docs</a></h3>
+      에셋 제작 및 조사 과정, 그리고 스크린샷을 포함한 로그입니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>📝 <a href="./07-meeting-notes">Meeting Notes</a></h3>
+      정기 및 비정기 회의에 대한 기록과 토론 내용을 확인할 수 있습니다.
+    </li>
+    <li style="padding: 10px;">
+      <h3>🚀 <a href="./08-release-and-deployment">Release and Deployment</a></h3>
+      프로젝트의 릴리즈 및 배포와 관련된 모든 문서를 확인할 수 있습니다.
+    </li>
+  </ul>
 </div>
