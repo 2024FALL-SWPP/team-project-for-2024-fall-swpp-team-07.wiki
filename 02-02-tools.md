@@ -10,3 +10,5 @@
 | Git                | 최신 버전        | Yes            |
 | Slack              | 최신 버전        | Optional       |
 | Zoom               | 최신 버전        | Optional       |
+| Google Drive       | 최신 버전        | Optional       |
+| Notion             | 최신 버전        | Optional       |
