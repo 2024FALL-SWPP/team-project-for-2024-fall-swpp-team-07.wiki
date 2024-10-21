@@ -19,14 +19,14 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [[햄스터공] reference 에셋 조사](06-hamsterball-01) | xxxx | 24.xx.xx 작성 완료 |
 | [[stickyball] reference 에셋 조사](06-stickyball-01) | xxxx | 24.xx.xx 작성 완료 |
-| [[농구공] reference 에셋 조사](06-basketball-01) | xxxx | 24.10.21 작성 완료 |
-| [[볼링공] reference 에셋 조사](06-bowlingball-01) | xxxx | 24.10.21 작성 완료 |
+| [[농구공] reference 에셋 조사](06-basketball-01) | xxxx | 24.10.21 작성중 |
+| [[볼링공] reference 에셋 조사](06-bowlingball-01) | xxxx | 24.10.21 작성중 |
 
 
 ### 지형 + 배경
 | Document                                  | Details                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[일반 지형] reference 에셋 조사](06-Terrain-01) | xxxx | 24.xx.xx 작성 완료 |
+| [[일반 지형] reference 에셋 조사](06-Terrain-01) | xxxx | 24.xx.xx 작성중 |
 
 
 ### 환경 (건물, obstacle 등)
