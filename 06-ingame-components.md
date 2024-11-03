@@ -31,9 +31,10 @@ reference url: https://madebyjawns.itch.io/itempack1
 
 물 지형 위를 떠다니는 식의 기믹이 있으면 재밌을 거 같기도?
 
-reference: https://assetstore.unity.com/packages/3d/vehicles/sea/polygrunt-low-poly-boat-177873
+reference: https://assetstore.unity.com/packages/3d/vehicles/sea/polygrunt-low-poly-boat-177873, https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-atmospheric-locations-pack-278928
 
 ![image](https://github.com/user-attachments/assets/bfbcd350-6a4e-408f-bbe6-fb3606d6e953)
+![image](https://github.com/user-attachments/assets/138e8b2b-728e-4ce5-8891-48e64a937f12)
 
 
 ## stage 선택화면용 에셋
