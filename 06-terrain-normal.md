@@ -23,4 +23,10 @@ reference: https://assetstore.unity.com/packages/3d/environments/landscapes/low-
 ![image](https://github.com/user-attachments/assets/050d8083-2ee3-45ee-80d8-c052d5a80e08)
 
 
+## 도로 및 인도 타일들
+
+reference: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-city-assets-234586
+
+![image](https://github.com/user-attachments/assets/befc5a92-bf30-4fcf-9db6-adae1eb98628)
+
 
