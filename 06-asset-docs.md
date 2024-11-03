@@ -24,10 +24,10 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 ### 지형 + 배경
 | Document                                  | Task ID                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[일반 지형] reference 에셋 확보](06-terrain-normal) | 11 | 24.11.02 작성중 |
-| [[모래 지형] reference 에셋 확보](06-terrain-sand) | 12 | 24.11.02 작성중 |
-| [[물 지형] reference 에셋 확보](06-terrain-water) | 13 | 24.11.02 작성중 |
-| [[불 지형] reference 에셋 확보](06-terrain-fire) | 14 | 24.11.03 작성완료 (추후 추가예정) |
+| [[일반 지형] reference 에셋 확보](06-terrain-normal) | 11 | 24.11.03 작성 완료 |
+| [[모래 지형] reference 에셋 확보](06-terrain-sand) | 12 | 24.11.03 작성 완료 |
+| [[물 지형] reference 에셋 확보](06-terrain-water) | 13 | 24.11.02 작성 완료 |
+| [[불 지형] reference 에셋 확보](06-terrain-fire) | 14 | 24.11.03 작성 완료 (추후 추가예정) |
 | [[하늘 배경] reference 사진 확보](06-environ-sky) | 26 | 24.11.02 작성 완료 |
 | [[텍스쳐] reference 사진 확보](06-environ-texture) | 26 | 24.11.02 작성 완료 |
 
@@ -35,7 +35,7 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 ### 환경 (건물, obstacle 등)
 | Document                                  | Task ID                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[건물] reference 에셋 확보](06-building-01) | xxxx | 24.xx.xx 작성 완료 |
+| [[건물] reference 에셋 확보](06-building-01) | xxxx | 24.11.03 작성 완료 |
 
 
 ### 기타
