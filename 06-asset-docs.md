@@ -36,7 +36,7 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 | Document                                  | Task ID                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [[건물] reference 에셋 확보](06-building-01) | xxxx | 24.11.03 작성 완료 |
-
+| [[vehicles] reference 에셋 확보](06-vehicle-01) | xxxx | 24.11.03 작성 완료 |
 
 ### 기타
 | Document                                  | Task ID                                                   | Status                     |
