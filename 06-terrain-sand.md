@@ -1,0 +1,20 @@
+## 자갈밭
+
+자갈밭 지형을 찾았다. 하지만 fbx에 material이 포함 안되어있어서 미리 찾아둔 texture png 파일을 material 화 해서 부여했다
+
+reference: https://www.cgtrader.com/items/212453/download-page
+
+![image](https://github.com/user-attachments/assets/741156bc-d101-4d7e-b626-c62ca853c761)
+
+## 사막 지형
+
+사막의 울퉁불퉁한 지형을 찾았다. .blender 파일에서 필요한 지형 부분만 따로 fbx로 import 한 뒤 unity prefab 화 시켰다
+
+reference: https://free3d.com/3d-model/desert-26147.html
+
+![image](https://github.com/user-attachments/assets/c71c2c5f-a3b8-4bfd-9acc-e39dd7c97a1d)
+
+![image](https://github.com/user-attachments/assets/64e48020-2e5a-4f2c-a9a3-f20adb785454)
+
+
+
