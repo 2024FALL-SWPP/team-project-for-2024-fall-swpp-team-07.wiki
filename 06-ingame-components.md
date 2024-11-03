@@ -35,3 +35,16 @@ reference: https://assetstore.unity.com/packages/3d/vehicles/sea/polygrunt-low-p
 
 ![image](https://github.com/user-attachments/assets/bfbcd350-6a4e-408f-bbe6-fb3606d6e953)
 
+
+## stage 선택화면용 에셋
+
+스테이지 선택할 때 (좌우로 드래그하면서), 스테이지의 컨셉을 보여주는 미니 에셋이 있으면 좋겠다고 생각. 아래 에셋을 적당히 변형시켜서 사용하면 야무질듯?
+
+reference: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-atmospheric-locations-pack-278928
+
+![image](https://github.com/user-attachments/assets/569167a5-e69c-48f6-8bc6-be7cf333f95d)
+
+
+
+
+
