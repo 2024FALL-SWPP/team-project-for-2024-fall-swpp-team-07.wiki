@@ -20,6 +20,9 @@
 | [10월 2주차 비정기회의.pdf](https://github.com/user-attachments/files/17355381/1012.pdf) | 2024-10-12 (1h 20m)      | All |
 | [10월 3주차 정기회의.pdf](https://github.com/user-attachments/files/17605449/cad21323-da79-49a0-9045-a48b17eb11cf_241016_._.pdf) | 2024-10-16 (1h 10m)      | All |
 | [10월 3주차 비정기회의.pdf](https://github.com/user-attachments/files/17478754/241018_._.pdf) | 2024-10-18 (2h)      | All |
+| [10월 4주차 비정기회의.pdf](https://github.com/user-attachments/files/17608826/241021_.pdf) | 2024-10-21 (1.5h)      | All |
+| [10월 4주차 정기회의.pdf](https://github.com/user-attachments/files/17608829/241023_.pdf) | 2024-10-23 (1h)      | All |
+| [10월 5주차 정기회의.pdf](https://github.com/user-attachments/files/17608832/241030_.pdf)  | 2024-10-30 (0.5h)      | All |
 
 
 
