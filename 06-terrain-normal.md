@@ -13,3 +13,14 @@ reference: https://assetstore.unity.com/packages/3d/vegetation/lowpoly-forest-li
 reference: https://free3d.com/3d-model/road-21297.html
 
 ![image](https://github.com/user-attachments/assets/8a6afd9a-dfc2-40e7-93ce-f13167f22cb6)
+
+## 일반 지형 조각들
+
+material을 잘 입혀서 재사용 가능하지 않을까
+
+reference: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-atmospheric-locations-pack-278928
+
+![image](https://github.com/user-attachments/assets/050d8083-2ee3-45ee-80d8-c052d5a80e08)
+
+
+
