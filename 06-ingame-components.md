@@ -25,3 +25,13 @@ reference url: https://madebyjawns.itch.io/itempack1
 ## 아몬드
 
 추후 blender로 직접 제작 예정
+
+
+## 보트
+
+물 지형 위를 떠다니는 식의 기믹이 있으면 재밌을 거 같기도?
+
+reference: https://assetstore.unity.com/packages/3d/vehicles/sea/polygrunt-low-poly-boat-177873
+
+![image](https://github.com/user-attachments/assets/bfbcd350-6a4e-408f-bbe6-fb3606d6e953)
+
