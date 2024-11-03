@@ -17,8 +17,10 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 ### 공
 | Document                                  | Task ID                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[bouncy ball] reference 에셋 확보](06-basketball-01) | 9 | 24.10.30 작성중 |
-| [[볼링공] reference 에셋 확보](06-bowlingball-01) | 7 | 24.10.30 작성중 |
+| [[럭비공] reference 에셋 확보](06-rugbyball-01) | 6 | 24.11.04 작성 완료 |
+| [[볼링공] reference 에셋 확보](06-bowlingball-01) | 7 | 24.11.04 작성 완료 |
+| [[sticky ball] reference 에셋 확보](06-stickyball-01) | 8 | 24.11.04 작성 완료 |
+| [[bouncy ball] reference 에셋 확보](06-bouncyball-01) | 9 | 24.11.04 작성 완료 |
 
 
 ### 지형 + 배경
