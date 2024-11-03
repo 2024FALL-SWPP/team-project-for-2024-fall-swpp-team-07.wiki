@@ -17,4 +17,24 @@ reference: https://free3d.com/3d-model/desert-26147.html
 ![image](https://github.com/user-attachments/assets/64e48020-2e5a-4f2c-a9a3-f20adb785454)
 
 
+## 절벽
+
+unity asset store에서 괜찮은 것을 찾아 unity 프로젝트에 import 후 사용할 것들만 정리하였다.
+
+reference: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-cliff-pack-67289
+
+![image](https://github.com/user-attachments/assets/4cd241a4-f68a-46c8-b6f6-70269a1f4fa8)
+
+
+## 돌
+
+혹시나 필요할까 싶어 찾아놓음. 색감은 나중에 찾아놓은 rock texture 파일들을 material로 입혀서 통일시키면 되지 않을까 싶음
+
+reference: https://assetstore.unity.com/packages/3d/environments/lowpoly-rocks-137970
+
+![image](https://github.com/user-attachments/assets/06f605a8-96a6-4299-b1ae-9b334980859c)
+
+
+
+
 
