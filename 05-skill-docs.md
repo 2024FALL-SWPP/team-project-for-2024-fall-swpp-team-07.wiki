@@ -11,5 +11,5 @@
 | [[Unity] Unity 로그인 기능.pdf](https://github.com/user-attachments/files/17451803/Unity.Login.pdf) | 로그인 기능 구현에 대한 사전조사 내용 기록 | 24.10.16 작성 완료 |
 | [[Unity] Canvas를 활용한 UI 개발.pdf](https://github.com/user-attachments/files/17457515/Unity.Unity_Canvas._._UI_.pdf)| 메뉴 화면 및 씬 간 이동 방식 등 UI에 대한 사전조사 내용 기록 | 24.10.16 작성 완료 |
 | [[Unity] texture 이미지를 material로 적용하기.pdf](https://github.com/user-attachments/files/17597134/Unity_._._._material._.pdf)| 이미지를 material로 적용하는 방식 기록 | 24.11.01 작성 완료 |
-
+| [[Unity] SketchFab 3D 모델을 Unity로 가져오기.pdf](https://github.com/user-attachments/files/17610173/c8312c47-17d7-4187-8fa7-149490b2a9fd_Unity_SketchFab_3D._unity._.pdf)| SketchFab plugin for Unity | 24.11.03 작성 완료 |
 
