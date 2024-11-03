@@ -35,6 +35,12 @@ reference: https://assetstore.unity.com/packages/3d/environments/lowpoly-rocks-1
 ![image](https://github.com/user-attachments/assets/06f605a8-96a6-4299-b1ae-9b334980859c)
 
 
+## 절벽 및 거대 돌
+
+reference: https://assetstore.unity.com/packages/3d/environments/landscapes/polygonal-foliage-asset-package-133037
+
+![image](https://github.com/user-attachments/assets/d61fa823-068b-457e-a906-3cad244ab38e)
+
 
 
 
