@@ -14,4 +14,4 @@
 | [[Unity] SketchFab 3D 모델을 Unity로 가져오기.pdf](https://github.com/user-attachments/files/17610173/c8312c47-17d7-4187-8fa7-149490b2a9fd_Unity_SketchFab_3D._unity._.pdf)| SketchFab plugin for Unity | 24.11.03 작성 완료 |
 | [[Github] Github_pr_리뷰할_때_브랜치_가져와서_로컬에서_테스트해보기.pdf](https://github.com/user-attachments/files/17610648/a5c2b408-0b02-46bc-bd02-46b21d5eb6c3_Github_pr_._._._._._.pdf)| pr 리뷰 잘하는 방법 | 24.11.03 작성 완료 |
 | [[Github] Github_브랜치_파서_작업하기.pdf](https://github.com/user-attachments/files/17610651/72408461-25bb-482e-a34f-ab17e0d83c44_Github_._._.pdf)| 브랜치 파서 작업하기 | 24.11.03 작성 완료 |
-
+| [[Unity] 물 부력 구현하기.pdf](https://github.com/user-attachments/files/17620950/8ba2414d-31e6-4c10-a166-d077f2cb2247_Unity_._._._._.pdf)| 부력부력 | 24.11.05 작성 완료 |
