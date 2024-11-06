@@ -14,16 +14,12 @@
   <h2>📑 Welcome to the Project Wiki 📑</h2>
   <ul style="list-style-type:none;">
     <li style="padding: 10px;">
-      <h3>📂 <a href="./01-team">Team</a></h3>
+      <h3>📂 <a href="./02-team">Team</a></h3>
       프로젝트를 이끄는 팀에 대한 소개와 팀 구성원에 대한 정보를 제공합니다.
     </li>
     <li style="padding: 10px;">
-      <h3>📋 <a href="./02-onboarding">Onboarding</a></h3>
-      엔지니어링 팀에 대한 소개와 온보딩에 관련된 문서입니다.
-    </li>
-    <li style="padding: 10px;">
-      <h3>🔧 <a href="./03-development-process">Development Process</a></h3>
-      소프트웨어 개발 절차 및 컨벤션을 설명합니다.
+      <h3>🔧 <a href="./03-development">Development Process</a></h3>
+      개발 절차 및 컨벤션을 설명합니다.
     </li>
     <li style="padding: 10px;">
       <h3>📄 <a href="./04-submissions">Submissions</a></h3>
@@ -40,10 +36,6 @@
     <li style="padding: 10px;">
       <h3>📝 <a href="./07-meeting-notes">Meeting Notes</a></h3>
       정기 및 비정기 회의에 대한 기록과 토론 내용을 확인할 수 있습니다.
-    </li>
-    <li style="padding: 10px;">
-      <h3>🚀 <a href="./08-release-and-deployment">Release and Deployment</a></h3>
-      프로젝트의 릴리즈 및 배포와 관련된 모든 문서를 확인할 수 있습니다.
     </li>
   </ul>
 </div>
