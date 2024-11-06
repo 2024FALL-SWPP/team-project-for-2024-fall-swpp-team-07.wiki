@@ -1,4 +1,4 @@
-# Asset Logs
+# Asset Docs
 
 에셋 제작 로그를 남기는 페이지입니다.
 
@@ -37,8 +37,8 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 ### 환경 (건물, obstacle 등)
 | Document                                  | Task ID                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
-| [[건물] reference 에셋 확보](06-building-01) | xxxx | 24.11.03 작성 완료 |
-| [[vehicles] reference 에셋 확보](06-vehicle-01) | xxxx | 24.11.03 작성 완료 |
+| [[건물] reference 에셋 확보](06-building-01) | - | 24.11.03 작성 완료 |
+| [[vehicles] reference 에셋 확보](06-vehicle-01) | - | 24.11.03 작성 완료 |
 | [[fan] reference 에셋 확보](06-fan-01) | 15 | 24.11.04 작성 완료 |
 
 ### 기타
