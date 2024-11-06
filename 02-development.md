@@ -1,3 +1,18 @@
+# Project Tools
+
+다음 도구들을 사용합니다:
+
+| Tool               | Version        | Required       |
+| ------------------ | -------------- | -------------- |
+| Unity              | 2021.3.42f1    | Yes            |
+| Blender            | 4.2.1 LTS      | Yes            |
+| Visual Studio Code | 최신 버전        | Yes            |
+| Git                | 최신 버전        | Yes            |
+| Slack              | 최신 버전        | Optional       |
+| Zoom               | 최신 버전        | Optional       |
+| Google Drive       | 최신 버전        | Optional       |
+| Notion             | 최신 버전        | Optional       |
+
 # 개발 프로세스
 
 이 애플리케이션은 수정된 Git Flow 방식을 사용하여 개발됩니다.
