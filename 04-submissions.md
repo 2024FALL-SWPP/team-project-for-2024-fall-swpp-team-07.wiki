@@ -3,7 +3,7 @@
 | 1차 제안서                     | [[Team 07] 프로젝트 제안서_1차.pdf](https://github.com/user-attachments/files/17355647/Team.07._1.pdf)                       | 2024-10-13                |
 | 2차 제안서                     |    [[Team 07] 세부 개발계획서 (2차).pdf](https://github.com/user-attachments/files/17469339/Team.07.2.pdf)          | 2024-10-22               |
 | 중간 발표 자료                  |  [[Team 07] 중간발표자료.pdf](https://github.com/user-attachments/files/17484103/Team.07.pdf)                  | 2024-10-23               |
-| 스프린트 1 관련 자료             | [SWPP_team01_sprint1.pdf](https://github.com/user-attachments/files/17659462/Team.07_Sprint.1_._v2.0.pdf)       | 2024-11-07               |
+| 스프린트 1 관련 자료             | [SWPP_team07_sprint1.pdf](https://github.com/user-attachments/files/17659462/Team.07_Sprint.1_._v2.0.pdf)       | 2024-11-07               |
 | 스프린트 2 관련 자료             |                                          | 2024-xx-xx               |
 | 스프린트 3 관련 자료             |                                          | 2024-xx-xx               |
 | 스프린트 4 관련 자료             |                                          | 2024-xx-xx               |
