@@ -26,7 +26,7 @@
 | [10월 4주차 비정기회의.pdf](https://github.com/user-attachments/files/17608826/241021_.pdf) | 2024-10-21 (1.5h)      | All |
 | [10월 4주차 정기회의.pdf](https://github.com/user-attachments/files/17608829/241023_.pdf) | 2024-10-23 (1h)      | All |
 | [스프린트1 계획 회의.pdf](https://github.com/user-attachments/files/17650702/2cf4e28f-d966-4523-897c-4fd03962372a_241030_.1_._.pdf)  | 2024-10-30 (0.5h)      | All |
-| [스크럼 회의.pdf](https://github.com/user-attachments/files/17650655/3f35200d-13ff-4cc4-9390-b89968b278bb_24113_._.pdf)  | 2024-11-03 (1h)      | All |
+| [스크럼 회의 (sp1_sc1).pdf](https://github.com/user-attachments/files/17650655/3f35200d-13ff-4cc4-9390-b89968b278bb_24113_._.pdf)  | 2024-11-03 (1h)      | All |
 | [스프린트1 회고 회의.pdf](https://github.com/user-attachments/files/17650298/61d2429f-3fa1-48d5-94e0-79e542ce83b9_24115_.1_._.pdf)  | 2024-11-05 (0.5h)      | All |
     
 > 각 회의록은 Notion을 통해 작성 후 pdf로 업로드 중입니다.  
