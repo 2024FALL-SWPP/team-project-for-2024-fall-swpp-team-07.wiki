@@ -16,7 +16,7 @@ blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 
 | [[bouncy ball] reference 에셋 확보](06-bouncyball-01) | 9 | 24.11.04 작성 완료 |
 | [[햄스터볼 1] reference 에셋 확보](06-hamsterball-01) | 4 | 24.11.04 작성 완료 |
 | [[햄스터볼 2] reference 에셋 확보](06-hamsterball-02) | 1, 2, 4 | 24.11.06 작성 완료 |
-| [[Summary] ball spec](06-Summary-01) | 5, 6, 7, 8, 9 | 24.11.07 작성 완료 |
+| [[Summary] Ball spec.](06-Summary-01) | 5, 6, 7, 8, 9 | 24.11.07 작성 완료 |
 
 
 
