@@ -23,12 +23,12 @@
 
 모든 브랜치는 다음과 같은 규칙에 따라 이름을 지정해야 합니다:
 
-- `feature/issue-{number}`: 새로운 기능 추가 시 사용
-- `bugfix/issue-{number}`: 버그 수정 시 사용
+- `feature/task-{number}`: 새로운 기능 추가 시 사용
+- `bugfix/task-{number}`: 버그 수정 시 사용
 
 예시:
-- `feature/issue-123`
-- `bugfix/issue-222`
+- `feature/task-123`
+- `bugfix/task-222`
 
 > 작업 유형에 따라 `feature`, `bugfix`, `refactor`, `test`, `docs`, `hotfix` 등을 지정합니다.
 
