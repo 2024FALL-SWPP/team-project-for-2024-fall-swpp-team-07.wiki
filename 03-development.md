@@ -23,18 +23,15 @@
 
 모든 브랜치는 다음과 같은 규칙에 따라 이름을 지정해야 합니다:
 
-- `feature/task-{number}`: 새로운 기능 추가 시 사용
-- `bugfix/task-{number}`: 버그 수정 시 사용
+- `feature/{간단한 설명}`: 새로운 기능 추가 시 사용
+- `bugfix/{간단한 설명}`: 버그 수정 시 사용
 
 예시:
-- `feature/task-123`
-- `bugfix/task-222`
+- `feature/stage1_design`
+- `bugfix/UI_pages`
+- `asset/balls`
 
 > 작업 유형에 따라 `feature`, `bugfix`, `refactor`, `test`, `docs`, `hotfix` 등을 지정합니다.
-
-> issue number에는 백로그 및 timeline에 기록되어 있는 `task id`를 적습니다.
-
-> 단 에셋 추가 작업 시에는 issue 번호 별로 관리하기 너무 복잡하므로 rough 하게 진행합니다
 
 ## 커밋 규칙
 
@@ -57,10 +54,12 @@
 예시:
 
 ```
-git commit -m "add: user login function, db connection"
+git commit -m "add: task 100: user login function, db connection"
 ```
 
 > `add:`, `fix:`, `refactor:`, `test:`, `style:` 등의 prefix와 함께 핵심 변경내용을 한두줄로 간결하게 요약하여 작성합니다. 
+
+> 할당된 task가 있는 경우 task [task_id]: 부분도 추가합니다
  
 
 ## 개발 시 주의할 점
