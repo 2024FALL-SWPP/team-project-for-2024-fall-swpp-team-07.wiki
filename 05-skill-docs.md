@@ -15,6 +15,6 @@
 | [[Github] Github_pr_리뷰할_때_브랜치_가져와서_로컬에서_테스트해보기.pdf](https://github.com/user-attachments/files/17610648/a5c2b408-0b02-46bc-bd02-46b21d5eb6c3_Github_pr_._._._._._.pdf)| pr 리뷰 잘하는 방법 | 24.11.03 작성 완료 |
 | [[Github] Github_브랜치_파서_작업하기.pdf](https://github.com/user-attachments/files/17610651/72408461-25bb-482e-a34f-ab17e0d83c44_Github_._._.pdf)| 브랜치 파서 작업하기 | 24.11.03 작성 완료 |
 | [[Unity] 물 부력 구현하기.pdf](https://github.com/user-attachments/files/17620950/8ba2414d-31e6-4c10-a166-d077f2cb2247_Unity_._._._._.pdf)| 부력부력 | 24.11.05 작성 완료 |
-| [[Unity] 공 탄성, 마찰 구현하기.pdf](https://github.com/user-attachments/files/17659307/60170b17-8258-45fa-a5dc-2f149d4c12ae_Unity_._._.pdf)| 탄성, 마찰 | 24.11.07 작성 완료 |
+| [[Unity] 공 탄성, 마찰 구현하기.pdf](https://github.com/user-attachments/files/17698530/6bed3792-d4f4-490e-b53e-2baf2078a25a_Unity_._._.pdf)| 탄성, 마찰 | 24.11.07 작성 완료 |
 | [[DB] 데이터베이스 선택 과정 및 DB 디자인.pdf](https://github.com/user-attachments/files/17692105/44b68a0c-ab92-40e6-8e87-fd837f23d86d_DB_._._._._DB_.pdf)| 데이터베이스 선택 과정 및 DB 디자인 | 24.11.09 작성 완료 |
 | [[DB] 일반로그인과 게스트로그인 디자인.pdf](https://github.com/user-attachments/files/17692106/620d1c24-d595-4e54-9739-33ca08056ba0_DB_._._.pdf)| 일반로그인과 게스트로그인 디자인 | 24.11.10 작성 완료 |
