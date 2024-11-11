@@ -9,8 +9,8 @@
 | Hamster Ball(Lv.2) | 0.15 | 1 | 0 | 0.05 | Mesh Collider | Regular Physic Material |
 
 ### Physic Material
-| Dynamic Friction   | Static Friction    | Bounciness         | Friction Combine   | Bounce Combine     |
-| ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
+| Physic Material    | Dynamic Friction   | Static Friction    | Bounciness         | Friction Combine   | Bounce Combine     |
+| ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
 | Bouncy Physic Material | 0.1 | 0.3 | 0.8 | Minimum | Maximum |
 | Ground Physic Material | 0.2 | 0.2 | 0.5 | Average | Average |
 | Heavy Physic Material | 0.08 | 0.3 | 0.05 | Minimum | Average |
