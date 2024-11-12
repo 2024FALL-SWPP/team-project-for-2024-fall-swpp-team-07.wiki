@@ -18,3 +18,5 @@
 | [[Unity] 공 탄성, 마찰 구현하기.pdf](https://github.com/user-attachments/files/17698530/6bed3792-d4f4-490e-b53e-2baf2078a25a_Unity_._._.pdf)| 탄성, 마찰 | 24.11.07 작성 완료 |
 | [[DB] 데이터베이스 선택 과정 및 DB 디자인.pdf](https://github.com/user-attachments/files/17692105/44b68a0c-ab92-40e6-8e87-fd837f23d86d_DB_._._._._DB_.pdf)| 데이터베이스 선택 과정 및 DB 디자인 | 24.11.09 작성 완료 |
 | [[DB] 일반로그인과 게스트로그인 디자인.pdf](https://github.com/user-attachments/files/17692106/620d1c24-d595-4e54-9739-33ca08056ba0_DB_._._.pdf)| 일반로그인과 게스트로그인 디자인 | 24.11.10 작성 완료 |
+| [[Unity] Unity에 Supabase DB 연결하기 및 테스팅.pdf](https://github.com/user-attachments/files/17719011/cc65718f-2927-4638-b981-b81b50fb7edc_Unity_Unity._Supabase_DB_._._.pdf)| Unity에 Supabase DB 연결하기 및 테스팅 | 24.11.12 작성 완료 |
+
