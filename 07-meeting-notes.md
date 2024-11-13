@@ -30,7 +30,6 @@
 | [스프린트1 회고 회의.pdf](https://github.com/user-attachments/files/17650298/61d2429f-3fa1-48d5-94e0-79e542ce83b9_24115_.1_._.pdf)  | 2024-11-05 (0.5h)      | All |
 | [11월 1주차 정기회의.pdf](https://github.com/user-attachments/files/17691193/241106_._.pdf)  | 2024-11-06 (1h)      | All |
 | [스크럼 회의 (sp2_sc1).pdf](https://github.com/user-attachments/files/17680957/ab41dae1-2fa8-4d77-b1de-a24c8be38b72_241108_.sp2_sc1.pdf)  | 2024-11-08 (0.5h)      | All |
-| [스크럼 회의 (sp2_sc3).pdf](https://github.com/user-attachments/files/17739476/198e4c6d-360d-42fb-8185-9000728ba291_241113_._._.sp2_sc3.pdf)  | 2024-11-13 (1h)      | All |
-
+| [스크럼 회의 (sp2_sc3).pdf](https://github.com/user-attachments/files/17739625/198e4c6d-360d-42fb-8185-9000728ba291_241113_._._.sp2_sc3.pdf)  | 2024-11-13 (1h)      | All |
 
 > 각 회의록은 Notion을 통해 작성 후 pdf로 업로드 중입니다.  
