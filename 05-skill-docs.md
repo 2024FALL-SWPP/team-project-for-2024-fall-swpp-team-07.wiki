@@ -20,4 +20,4 @@
 | [[DB] 일반로그인과 게스트로그인 디자인.pdf](https://github.com/user-attachments/files/17692106/620d1c24-d595-4e54-9739-33ca08056ba0_DB_._._.pdf)| 일반로그인과 게스트로그인 디자인 | 24.11.10 작성 완료 |
 | [[Unity] Unity에 Supabase DB 연결하기 및 테스팅.pdf](https://github.com/user-attachments/files/17731565/018310bc-5aea-4aec-aca6-2d18992e4a35_Unity_Unity._Supabase_DB_._._.pdf)| Unity에 Supabase DB 연결하기 및 테스팅 | 24.11.12 작성 완료 |
 | [[Unity] Session 및 SupabaseManager를 씬 전환 시에도 유지하려면.pdf](https://github.com/user-attachments/files/17720214/6e202239-b447-4a0f-af4c-5e73891a7806_Unity_Session_._SupabaseManager._._._._.pdf)| 싱글톤 디자인 패턴 적용해보기 | 24.11.13 작성 완료 |
-| [[Unity] Scene Transition 시 화면 어두워지는 문제 해결하기.pdf](https://github.com/user-attachments/files/17777321/a4f1b023-8f3f-497f-b1dc-a8fc62ec1446_Unity_Scene_Transition_._._._Issue_.pdf)| Directional Light Scene별 적용 | 24.11.16 작성 완료 |
+| [[Unity] Scene Transition 시 화면 어두워지는 문제 해결하기.pdf](https://github.com/user-attachments/files/17777702/a4f1b023-8f3f-497f-b1dc-a8fc62ec1446_Unity_Scene_Transition_._._._Issue_.pdf)| Directional Light Scene별 적용 | 24.11.16 작성 완료 |
