@@ -33,4 +33,5 @@
 | [[Unity] Session 및 SupabaseManager를 씬 전환 시에도 유지하려면.pdf](https://github.com/user-attachments/files/17720214/6e202239-b447-4a0f-af4c-5e73891a7806_Unity_Session_._SupabaseManager._._._._.pdf)| 싱글톤 디자인 패턴 적용해보기 | 24.11.13 작성 완료 |
 | [[Unity] Scene Transition 시 화면 어두워지는 문제 해결하기.pdf](https://github.com/user-attachments/files/17777719/35845863-2ef6-4011-85f5-09466107b2a7_Unity_Scene_Transition_._._._Issue_.pdf)| Directional Light Scene별 적용 | 24.11.16 작성 완료 |
 | [[Unity] [Supabase] 게임_내_다양한_로직_구현하기.pdf](https://github.com/user-attachments/files/17833656/4dda1dba-28ca-477e-841b-340b07fc951d_Unity_supabase_._._._._.pdf)| supabase 연결 및 씬 | 24.11.20 작성 완료 |
-| [[Unity] LineRenderer로 포물선 궤도 구현하기.pdf](https://github.com/user-attachments/files/17834507/96fb6017-ef77-4e7f-897d-590cc5fb46fd_Unity_Line_Renderer._._._.pdf)| LineRenderer 대포에 적용 | 24.11.20 작성 완료 |
+| [[Unity] LineRenderer로 포물선 궤도 구현하기.pdf](https://github.com/user-attachments/files/17834507/96fb6017-ef77-4e7f-897d-590cc5fb46fd_Unity_Line_Renderer._._._.pdf)| LineRenderer 대포에 적용 | 24.11.20 작성 완료 | 
+| [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/17845369/5fa90a60-990b-4dda-bf1d-579ad7b97c1b_Unity_Hamster_Ball_._._._.pdf)| 햄스터가 자연스럽게 공을 굴리도록 구현 | 24.11.21 작성 완료 |
