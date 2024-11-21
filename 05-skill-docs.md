@@ -23,3 +23,4 @@
 | [[Unity] Scene Transition 시 화면 어두워지는 문제 해결하기.pdf](https://github.com/user-attachments/files/17777719/35845863-2ef6-4011-85f5-09466107b2a7_Unity_Scene_Transition_._._._Issue_.pdf)| Directional Light Scene별 적용 | 24.11.16 작성 완료 |
 | [[Unity] [Supabase] 게임_내_다양한_로직_구현하기.pdf](https://github.com/user-attachments/files/17833656/4dda1dba-28ca-477e-841b-340b07fc951d_Unity_supabase_._._._._.pdf)| supabase 연결 및 씬 | 24.11.20 작성 완료 |
 | [[Unity] LineRenderer로 포물선 궤도 구현하기.pdf](https://github.com/user-attachments/files/17834507/96fb6017-ef77-4e7f-897d-590cc5fb46fd_Unity_Line_Renderer._._._.pdf)| LineRenderer 대포에 적용 | 24.11.20 작성 완료 |
+| [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/17844145/3166a79e-41ed-4caf-b8df-f817ddf6191f_Unity_Hamster_Ball_._._._.pdf)| Hamster가 공을 자연스럽게 굴리게 구현 | 24.11.21 작성 완료 |
