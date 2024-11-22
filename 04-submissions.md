@@ -1,8 +1,8 @@
-## Link가 있는 문서의 경우 Link 로 보는 것을 추천드립니다. 감사합니다.
+### Link가 있는 문서의 경우 Link 로 보는 것을 추천드립니다. 감사합니다.
 
 | 항목                         | PDF 파일                                  | Google Docs Link          | 최종 업로드일            |
 |------------------------------|-------------------------------------------|-------------------------|-----------------------|
-| 1차 제안서                     | [[Team 07] 프로젝트 제안서_1차.pdf](https://github.com/user-attachments/files/17355647/Team.07._1.pdf)                       |     | 2024-10-13                |
+| 1차 제안서                     | [[Team 07] 프로젝트 제안서_1차.pdf](https://github.com/user-attachments/files/17355647/Team.07._1.pdf)                       | [Link](https://docs.google.com/document/d/1xlprA7F53wctduEY8uqoFrJc34Jx5S0b/edit?usp=sharing&ouid=118068390467859537561&rtpof=true&sd=true)    | 2024-10-13                |
 | 2차 제안서                     |    [[Team 07] 세부 개발계획서 (2차).pdf](https://github.com/user-attachments/files/17469339/Team.07.2.pdf)          | [Link](https://docs.google.com/document/d/1lJHyEghguo57Aem82Gjbp5gkhVMzAPAS/edit?usp=sharing&ouid=118068390467859537561&rtpof=true&sd=true) | 2024-10-22               |
 | 중간 발표 자료                  |  [[Team 07] 중간발표자료.pdf](https://github.com/user-attachments/files/17484103/Team.07.pdf)                  |    | 2024-10-23               |
 | 스프린트 1 관련 자료             | [SWPP_team07_sprint1.pdf](https://github.com/user-attachments/files/17659462/Team.07_Sprint.1_._v2.0.pdf)       | [Link](https://docs.google.com/document/d/1txn_xzICTw19xvgyiUioYwaAbCXY3fym-B0H1z8cH_0/edit?usp=sharing)  | 2024-11-07               |
