@@ -38,3 +38,7 @@
 |[[Unity] Render Texture을 이용한 미니맵 등 UI 구현.pdf](https://github.com/user-attachments/files/17845824/Unity.Render.Texture.UI.pdf)| 게임 속 오브젝트를 UI로 나타내는 방법 | 24.11.20 작성 완료 |
 | [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/17845369/5fa90a60-990b-4dda-bf1d-579ad7b97c1b_Unity_Hamster_Ball_._._._.pdf)| 햄스터가 자연스럽게 공을 굴리도록 구현 | 24.11.21 작성 완료 |
 | [[Unity] 게이지 바 구현.pdf](https://github.com/user-attachments/files/17845490/5358958c-446f-4356-b26c-6f467879b214_Unity_._._._._.pdf)| 대포의 발사 세기를 Gauge Bar로 표현 | 24.11.21 작성 완료 |
+
+### Sprint 3
+| Document                                  | Details                                                   | Status                     |
+| ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
