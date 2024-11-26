@@ -2,7 +2,7 @@
 
 에셋 제작 로그를 남기는 페이지입니다.
 
-blend 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 스크린샷으로 남겨 관리하기 위함입니다.
+blender 파일은 git Repo에 관리하되, reference 조사 및 제작 과정을 스크린샷으로 남겨 관리하기 위함입니다.
 
 > 각 로그는 markdown 형태로 wiki subpage로 작성합니다.
 
