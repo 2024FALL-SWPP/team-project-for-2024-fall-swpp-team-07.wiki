@@ -2,7 +2,7 @@
 
 개발 과정에서 로그를 남기기 위한 페이지입니다
 
-> 각 개발 로그는 Notion을 통해 작성 후 pdf로 업로드 중입니다.
+> 각 개발 로그는 Notion을 통해 작성 후 pdf로 업로드 중입니다. (Notion Link: [Team 07 Skill Docs](https://irradiated-mail-960.notion.site/11c8702bbb238031af8af57ec8a91c4f?v=11c8702bbb2381d380f9000ce2786e57))
 
 ### Prep
 | Document                                  | Details                                                   | Status                     |
