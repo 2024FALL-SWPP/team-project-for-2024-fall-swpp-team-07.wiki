@@ -13,7 +13,7 @@
 필요한 경우 추가적인 회의를 소집하여 긴급한 문제를 해결하거나 피드백을 공유합니다.
 
 
-## 회의록
+## 회의록 (Notion Link: [Team 07 Meeting Notes](https://irradiated-mail-960.notion.site/1138702bbb2380c5aa05d27ce6467e99?v=1138702bbb2381d1a6bf000c74e20daa))
 
 | Document                                | Date (Duration)           | Participants           |
 | --------------------------------------- | ------------------------- | ---------------------- |
