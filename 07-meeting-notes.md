@@ -14,6 +14,8 @@
 
 
 ## 회의록 (Notion Link: [Team 07 Meeting Notes](https://irradiated-mail-960.notion.site/1138702bbb2380c5aa05d27ce6467e99?v=1138702bbb2381d1a6bf000c74e20daa))
+> 각 회의록은 Notion을 통해 작성 후 pdf로 업로드 중입니다.  
+
 
 | Document                                | Date (Duration)           | Participants           |
 | --------------------------------------- | ------------------------- | ---------------------- |
@@ -39,4 +41,4 @@
 
 
 
-> 각 회의록은 Notion을 통해 작성 후 pdf로 업로드 중입니다.  
+
