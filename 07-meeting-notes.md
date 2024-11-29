@@ -38,7 +38,5 @@
 | [스프린트2 회고 회의.pdf](https://github.com/user-attachments/files/17824077/857ad078-32c9-4428-bf0f-b1aab15fde91_241119_.2_._.pdf)  | 2024-11-19 (1h 15m)      | All |
 | [스프린트3 계획 회의.pdf](https://github.com/user-attachments/files/17911289/3.pdf) | 2024-11-20 (30m)      | All |
 | [스크럼 회의 (sp3_sc1).pdf](https://github.com/user-attachments/files/17873694/e09abcdf-4c76-41aa-89ec-6f4a39eb0186_241122_._.sp3_sc1.pdf)  | 2024-11-22 (1h)      | All |
-
-
-
-
+| [스크럼 회의 (sp3_sc3).pdf](https://github.com/user-attachments/files/17961363/8d27e480-84ab-4eb7-b4a1-773c54afbf8a_241127_._.sp3_sc3.pdf)  | 2024-11-27 (1h)      | All |
+| [스크럼 회의 (sp3_sc4).pdf](https://github.com/user-attachments/files/17961362/786e3c73-4ea5-4f62-aa33-78e4508bdb43_241129_._.sp3_sc4.pdf)  | 2024-11-29 (1h)      | All |
