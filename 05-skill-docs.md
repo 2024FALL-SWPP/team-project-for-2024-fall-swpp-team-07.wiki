@@ -44,3 +44,6 @@
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [[Unity] 환경설정 구현하기(feat. Singleton).pdf](https://github.com/user-attachments/files/17891820/97d1ee0f-1e1b-4ff6-892e-b069f97b345d_Unity_._._.feat._.pdf)| 싱글톤 디자인 패턴을 이용해 환경설정 구현하기 | 24.11.24 작성 완료 |
 | [[Unity] 인게임(스테이지) 코드 디자인 패턴 적용하기 및 리펙토링.pdf](https://github.com/user-attachments/files/17967893/b55b2209-9829-4996-8006-1bd240f15970_Unity_._._._._._._.pdf)| 인게임 코드 디자인 패턴 적용하여 리팩토링하기 | 24.12.01 작성 완료 |
+| [[Unity] 인게임(스테이지) 팝업 로직 및 구조.pdf](https://github.com/user-attachments/files/18007934/602f68e1-bbc6-42fb-af54-2bb0b8ab84a8_Unity_._._._.pdf)| 팝업 로직 디자인 패턴 및 관리 | 24.12.04 작성 완료 |
+| [[Unity] Physic Material 활용하기.pdf](https://github.com/user-attachments/files/18008073/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| Physic Material 활용하는 법 | 24.12.04 작성 완료 |
+| [[Unity] Scene Transition 관리계획.pdf](https://github.com/user-attachments/files/18008042/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| 화면 전환 관리 | 24.12.04 작성 완료 |
