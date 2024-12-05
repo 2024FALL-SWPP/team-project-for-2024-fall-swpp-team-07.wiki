@@ -36,7 +36,7 @@
 | [[Unity] [Supabase] 게임_내_다양한_로직_구현하기.pdf](https://github.com/user-attachments/files/17833656/4dda1dba-28ca-477e-841b-340b07fc951d_Unity_supabase_._._._._.pdf)| supabase 연결 및 씬 | 24.11.20 작성 완료 |
 | [[Unity] LineRenderer로 포물선 궤도 구현하기.pdf](https://github.com/user-attachments/files/17834507/96fb6017-ef77-4e7f-897d-590cc5fb46fd_Unity_Line_Renderer._._._.pdf)| LineRenderer 대포에 적용 | 24.11.20 작성 완료 | 
 |[[Unity] Render Texture을 이용한 미니맵 등 UI 구현.pdf](https://github.com/user-attachments/files/17845824/Unity.Render.Texture.UI.pdf)| 게임 속 오브젝트를 UI로 나타내는 방법 | 24.11.20 작성 완료 |
-| [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/18024348/a3e54a24-e87f-49e4-a67d-39e249f06d11_Unity_Hamster_Ball_._._._.pdf) | 햄스터가 자연스럽게 공을 굴리도록 구현 | 24.11.21 작성 완료 |
+| [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/18024539/2153d3a1-fc47-4704-91f2-b706b438d3eb_Unity_Hamster_Ball_._._._.pdf) | 햄스터가 자연스럽게 공을 굴리도록 구현 | 24.11.21 작성 완료 |
 | [[Unity] 게이지 바 구현.pdf](https://github.com/user-attachments/files/17845490/5358958c-446f-4356-b26c-6f467879b214_Unity_._._._._.pdf)| 대포의 발사 세기를 Gauge Bar로 표현 | 24.11.21 작성 완료 |
 
 ### Sprint 3
@@ -44,6 +44,7 @@
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [[Unity] 환경설정 구현하기(feat. Singleton).pdf](https://github.com/user-attachments/files/17891820/97d1ee0f-1e1b-4ff6-892e-b069f97b345d_Unity_._._.feat._.pdf)| 싱글톤 디자인 패턴을 이용해 환경설정 구현하기 | 24.11.24 작성 완료 |
 | [[Unity] 인게임(스테이지) 코드 디자인 패턴 적용하기 및 리펙토링.pdf](https://github.com/user-attachments/files/17967893/b55b2209-9829-4996-8006-1bd240f15970_Unity_._._._._._._.pdf)| 인게임 코드 디자인 패턴 적용하여 리팩토링하기 | 24.12.01 작성 완료 |
+| [[Unity] Hamster Ball 회전 및 애니메이션 적용.pdf](https://github.com/user-attachments/files/18024348/a3e54a24-e87f-49e4-a67d-39e249f06d11_Unity_Hamster_Ball_._._._.pdf) | 햄스터가 자연스럽게 공을 굴리도록 구현 | 24.12.03 업데이트 완료 |
 | [[Unity] 인게임(스테이지) 팝업 로직 및 구조.pdf](https://github.com/user-attachments/files/18007934/602f68e1-bbc6-42fb-af54-2bb0b8ab84a8_Unity_._._._.pdf)| 팝업 로직 디자인 패턴 및 관리 | 24.12.04 작성 완료 |
 | [[Unity] Physic Material 활용하기.pdf](https://github.com/user-attachments/files/18008073/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| Physic Material 활용하는 법 | 24.12.04 작성 완료 |
 | [[Unity] Scene Transition 관리계획.pdf](https://github.com/user-attachments/files/18008042/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| 화면 전환 관리 | 24.12.04 작성 완료 |
