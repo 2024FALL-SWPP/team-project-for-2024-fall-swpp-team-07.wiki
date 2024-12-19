@@ -48,3 +48,10 @@
 | [[Unity] 인게임(스테이지) 팝업 로직 및 구조.pdf](https://github.com/user-attachments/files/18007934/602f68e1-bbc6-42fb-af54-2bb0b8ab84a8_Unity_._._._.pdf)| 팝업 로직 디자인 패턴 및 관리 | 24.12.04 작성 완료 |
 | [[Unity] Physic Material 활용하기.pdf](https://github.com/user-attachments/files/18008073/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| Physic Material 활용하는 법 | 24.12.04 작성 완료 |
 | [[Unity] Scene Transition 관리계획.pdf](https://github.com/user-attachments/files/18008042/a3960ecc-58e5-4adc-8cda-20edf6aca75e_Unity_Scene_Transition_.pdf)| 화면 전환 관리 | 24.12.04 작성 완료 |
+
+### Sprint 4
+| Document                                  | Details                                                   | Status                     |
+| ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
+| [[Unity] 인게임 사운드 관리하기 (feat. 싱글톤).pdf](https://github.com/user-attachments/files/18200325/Unity_._._._.feat._.pdf)| 싱글톤 디자인 패턴을 이용해 사운드 매니져 구현하기 | 24.12.19 작성 완료 |
+| [[Unity] 스킨 구현 및 스킨 적용 로직 구현하기.pdf](https://github.com/user-attachments/files/18200321/Unity_._._._._._._.pdf)| 스킨을 어떻게 만들었고 어떻게 적용했는지 이모저모 | 24.12.19 작성 완료 |
+| [[Unity] SAVE_THE_HAMSTER 프로젝트 빌드 및 배포하기.pdf](https://github.com/user-attachments/files/18200318/SAVE_THE_HAMSTER_._._._.pdf)| 프로젝트 빌드 및 배포 과정에서 겪었던 어려움 이모저모 | 24.12.20 작성 완료 |
