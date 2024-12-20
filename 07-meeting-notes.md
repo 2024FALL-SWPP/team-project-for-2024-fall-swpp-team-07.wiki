@@ -43,3 +43,4 @@
 | [스크럼 회의 (sp3_sc4).pdf](https://github.com/user-attachments/files/17961362/786e3c73-4ea5-4f62-aa33-78e4508bdb43_241129_._.sp3_sc4.pdf)  | 2024-11-29 (1h)      | All |
 | [스크럼 회의 (sp3_sc5).pdf](https://github.com/user-attachments/files/17969654/3d13c3b8-33c9-4e6f-907c-04d7e4c9916c_241201_._.sp3_sc5.pdf)  | 2024-12-01 (1h 20m)      | All | 
 | [스크럼 회의(sp3_sc6)및 스프린트3 회고 회의 .pdf](https://github.com/user-attachments/files/18005814/61711664-2ea5-41a6-b1d1-3090c70210b7_241203_._.sp3_sc6._._sprint3_._.pdf)  | 2024-12-03 (1h)      | All |
+| [스크럼 회의 (sp4_sc3).pdf](https://github.com/user-attachments/files/18208022/78bc9a6e-a482-4b1a-b467-5563dad8b5d9_241217_._.sp4_sc3.pdf)  | 2024-12-03 (1.5h)      | All |
