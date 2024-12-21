@@ -10,7 +10,7 @@
 | 스프린트 3 관련 자료             |    [SWPP_team07_sprint3.pdf](https://github.com/user-attachments/files/18031650/SWPP_team07_sprint3.pdf) |   [Link](https://docs.google.com/document/d/1oJlDleR1Jz6U0DZt5wZw-JsWnyoWwmdIWKf2RaOhErQ/edit?usp=sharing)           | 2024-12-05     |
 | 스프린트 4 관련 자료             |          [SWPP_team07_sprint4.pdf](https://github.com/user-attachments/files/18218634/SWPP_team07_sprint4.pdf)                 |  [Link](https://docs.google.com/document/d/1lR4umAbO6jr5usJMhe2G2gOOzeHaYCv-oW1H5dd032E/edit?tab=t.0)              | 2024-12-21              |
 | 기말 보고서                    |          [SWPP_team07_final.pdf](https://github.com/user-attachments/files/18218637/SWPP_team07_final.pdf)      |     [Link](https://docs.google.com/document/d/1GzDlmzgAo6kBrI4u1D2nvn83Lqhwv7b49yoRnLT_hGw/edit?tab=t.0)    | 2024-12-21               |
-| 기말 발표 자료                  |     [[Team 07] 기말발표자료.pdf](https://github.com/user-attachments/files/18218638/Team.07.pdf)  |                | 2024-12-17               |
+| 기말 발표 자료                  |     [[Team 07] 기말발표자료.pdf](https://github.com/user-attachments/files/18218638/Team.07.pdf)  |                | 2024-12-21               |
 
 
 
