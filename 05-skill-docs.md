@@ -55,3 +55,5 @@
 | [[Unity] 인게임 사운드 관리하기 (feat. 싱글톤).pdf](https://github.com/user-attachments/files/18200325/Unity_._._._.feat._.pdf)| 싱글톤 디자인 패턴을 이용해 사운드 매니져 구현하기 | 24.12.19 작성 완료 |
 | [[Unity] 스킨 구현 및 스킨 적용 로직 구현하기.pdf](https://github.com/user-attachments/files/18200321/Unity_._._._._._._.pdf)| 스킨을 어떻게 만들었고 어떻게 적용했는지 이모저모 | 24.12.19 작성 완료 |
 | [[Unity] SAVE_THE_HAMSTER 프로젝트 빌드 및 배포하기.pdf](https://github.com/user-attachments/files/18200318/SAVE_THE_HAMSTER_._._._.pdf)| 프로젝트 빌드 및 배포 과정에서 겪었던 어려움 이모저모 | 24.12.20 작성 완료 |
+| [[Unity] StageManager을 활용한 각 StageNManager 구현.pdf](https://github.com/user-attachments/files/18217029/086bf382-6ab4-428b-a909-65d73ed9fdf4_Unity_StageManager._._._StageNManager_.pdf)| StageManager 리팩토링 이용 | 24.12.21 작성 완료 |
+| [[Unity] 리팩토링한 코드를 이용한 턴 인식 및 관리.pdf](https://github.com/user-attachments/files/18217028/3361be49-572b-43eb-818c-a403c2a6cf29_Unity_._._._._._._.pdf)| 벌타 및 기타 턴 관련 기능 구현 | 24.12.21 작성 완료 |
